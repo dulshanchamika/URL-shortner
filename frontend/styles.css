@@ -1,0 +1,39 @@
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; }
+body { margin: 0; font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; background: #0b1020; color: #eaf0ff; }
+
+.container { max-width: 960px; margin: 0 auto; padding: 24px; }
+.header { display: flex; flex-direction: column; gap: 6px; margin: 8px 0 20px; }
+.logo { font-weight: 800; font-size: 24px; letter-spacing: 0.4px; }
+.subtitle { color: #b9c4ff; font-size: 14px; }
+
+.card { background: #121837; border: 1px solid #26306b; border-radius: 12px; padding: 16px; box-shadow: 0 10px 30px rgba(0,0,0,0.35); }
+.form { margin-bottom: 16px; }
+.row { display: flex; gap: 10px; width: 100%; }
+.row.two > * { flex: 1; }
+.row + .row { margin-top: 10px; }
+.row.actions { align-items: center; }
+
+input { width: 100%; background: #0f1430; color: #eaf0ff; border: 1px solid #2c3a7a; border-radius: 10px; padding: 12px 12px; font-size: 14px; }
+input:focus { outline: none; border-color: #6d8cff; box-shadow: 0 0 0 3px rgba(109,140,255,0.25); }
+
+button { background: #1b2552; border: 1px solid #2c3a7a; color: #dfe6ff; padding: 10px 12px; border-radius: 10px; cursor: pointer; font-weight: 600; }
+button:hover { background: #22306b; }
+button.primary { background: #5b7cff; border-color: #5b7cff; color: white; }
+button.primary:hover { background: #6a88ff; }
+button.danger { background: #ff5b7b; border-color: #ff5b7b; color: white; }
+button.danger:hover { background: #ff6b88; }
+
+.loading, .error, .empty { margin: 10px 0; color: #b9c4ff; }
+.error { color: #ff92a5; }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; }
+.link-item .top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.link-item .meta { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.link-item .title { font-weight: 700; font-size: 16px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.link-item a.short { color: #9ec0ff; text-decoration: none; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace; font-size: 13px; }
+.link-item a.short:hover { text-decoration: underline; }
+.link-item .url-row { margin-top: 8px; }
+.link-item .url { color: #c7d4ff; font-size: 13px; word-break: break-all; }
+.link-item input.full { width: 100%; }
+.link-item .qr { display: flex; align-items: center; gap: 12px; margin-top: 12px; }
